@@ -1,0 +1,72 @@
+.card{
+background:linear-gradient(
+135deg,
+rgba(255,255,255,0.22),
+rgba(255,255,255,0.08)
+);
+border:1px solid var(--border);
+border-radius:22px;
+padding:24px;
+transition:0.35s;
+box-shadow:0 12px 30px rgba(0,0,0,0.35);
+}
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+.avatar{
+border-radius:50%;
+width:44px;
+border:3px solid var(--accent);
+}
+.btn{
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,var(--primary),var(--accent));
+color:#022c22;
+font-weight:bold;
+letter-spacing:0.5px;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{
+transform:scale(1.05);
+}
+input{
+width:100%;
+padding:14px;
+margin:12px 0;
+border:none;
+border-radius:30px;
+background:rgba(255,255,255,0.25);
+color:#022c22;
+font-weight:500;
+}
+input:focus{
+outline:none;
+background:white;
+}
+.badge{
+padding:6px 16px;
+border-radius:999px;
+font-size:12px;
+font-weight:bold;
+color:#022c22;
+}
+.active{background:#4ade80}
+.complete{background:#94a3b8}
+.pending{background:#facc15}
+.login-body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+.login-card{
+width:360px;
+}
+.course{
+display:block;
+}

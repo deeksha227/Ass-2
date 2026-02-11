@@ -1,0 +1,27 @@
+:root{
+--bg1:#022c22;
+--bg2:#0f766e;
+--primary:#14b8a6;
+--accent:#fb923c;
+--yellow:#facc15;
+--glass:rgba(255,255,255,0.14);
+--border:rgba(255,255,255,0.2);
+--text:#ecfeff;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Trebuchet MS', Segoe UI, Arial, sans-serif;
+}
+body{
+background:
+radial-gradient(circle at top right, #134e4a, transparent 40%),
+radial-gradient(circle at bottom left, #042f2e, transparent 45%),
+linear-gradient(135deg,var(--bg1),var(--bg2));
+min-height:100vh;
+color:var(--text);
+}
+h1,h2,h3{margin-bottom:10px}
+ul{padding-left:20px}
+a{text-decoration:none;color:inherit}
